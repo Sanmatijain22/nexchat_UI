@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Rajdhani:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Core Colors - Shared UI Theme */
+  --bg: #0a0a14;
+  --sidebar: #0d0d1a;
+  --card: #111122;
+  --card2: #13132a;
+  --text: #eaeaea;
+  --muted: #8a8fa8;
+  --border: #1e1e3a;
+  --border-glow: rgba(255, 255, 255, 0.08);
+
+  /* Theme Accents (Managed by ThemeContext) */
+  --accent-primary: #6c63ff;
+  --accent-glow: rgba(108, 99, 255, 0.4);
+  --accent-blue: #00d2ff;
+  --accent-pink: #ff3c8e;
+
+  /* Legacy variable mapping */
+  --bg-dark: var(--bg);
+  --bg-sidebar: var(--sidebar);
+  --bg-card: var(--card);
+  --primary-color: var(--accent-primary);
+  --text-primary: var(--text);
+  --text-muted: var(--muted);
+  --border-color: var(--border);
+  
+  /* Chat Bubbles */
+  --bubble-received: var(--card2);
+  --bubble-sent: var(--accent-primary);
+
+  --bubble-glow-purple: 0 0 15px rgba(108, 99, 255, 0.3);
+  --bubble-glow-blue: 0 0 15px rgba(0, 210, 255, 0.3);
+  
+  /* Spacing & Radius */
+  --border-radius-lg: 14px;
+  --border-radius-md: 8px;
+  --spacing-xs: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  
+  /* Transitions */
+  --transition-smooth: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: all 0.15s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  overflow: hidden;
+  letter-spacing: -0.02em;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+input, textarea {
+  font-family: inherit;
+  outline: none;
+}

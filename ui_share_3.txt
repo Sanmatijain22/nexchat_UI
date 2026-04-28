@@ -1,0 +1,1 @@
+// Paste your frontend UI code here for component 3

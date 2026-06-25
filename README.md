@@ -1,16 +1,49 @@
-# React + Vite
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ec4899,7c3aed&height=180&section=header&text=NexChat%20UI&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Modern%20Chat%20Interface%20%C2%B7%20JavaScript%20%C2%B7%20Responsive&descAlignY=55&descSize=15"/>
+</div>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<div align="center">
 
-Currently, two official plugins are available:
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+</div>
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🌐 What is NexChat UI?
+A **modern frontend chat interface** mimicking real messaging apps — designed to integrate with the Java chat_system backend.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Features
+- 💬 Chat window with message bubbles
+- 👤 Contact list sidebar
+- 🕐 Timestamp display
+- 🌙 Dark / Light theme toggle
+- 📱 Fully responsive layout
+- ✨ Smooth CSS animations
+
+---
+
+## 🏗️ Planned Integration
+```
+NexChat UI → WebSocket/REST → chat_system (Java Backend)
+```
+
+---
+
+## 🚀 Quick Start
+```bash
+git clone https://github.com/Sanmatijain22/nexchat_UI.git
+cd nexchat_UI
+# Open index.html in your browser
+```
+
+<div align="center">
+<i>✨ Built by Sanmati Jain · B.Tech CSE (AI & ML) · Chandigarh University ✨</i>
+</div>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ec4899,7c3aed&height=100&section=footer"/>
+</div>
